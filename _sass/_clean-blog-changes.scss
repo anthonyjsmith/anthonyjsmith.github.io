@@ -10,9 +10,23 @@
 div.a2a_kit.a2a_kit_size_32.a2a_default_style {
   margin-top: 2rem;
 }
+// Fix small spacing when ul borders h2 or h3
+h2, h3 {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
 
 // underline (for when article is used in place of p: see "p a" in theme)
 article li a {
+  text-decoration: underline;
+}
+h2 a {
+  text-decoration: underline;
+}
+h3 a {
+  text-decoration: underline;
+}
+h4 a {
   text-decoration: underline;
 }
 // blockquote styling
