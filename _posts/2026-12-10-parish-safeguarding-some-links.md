@@ -8,7 +8,7 @@ date: 2026-12-10 20:19:02.968190000 +00:00
 ---
 I thought I'd try to put together a collection of links related to Church of England parish safeguarding. I'm certainly not an expert, and I haven't read all of the resources below in full. But I thought it would be helpful (to me, at least) to try to put everything in one place, along with some brief annotations to help me remember where to find things.
 
-As with any list of links, what follows is bound to go out of date, almost immediately! It was originally posted on **10 December 2026** (and hasn't been updated since). Do [contact me](/contact/) if you spot any errors, and I will try to keep it reasonably accurate.
+As with any list of links, what follows is bound to go out of date, almost immediately! It was originally posted on **10 December 2026**, with minor updates most recently on **11 December 2026**. Do [contact me](/contact/) if you spot any errors, and I will try to keep it reasonably accurate.
 
 I tend to think that it's often worth going directly to the most authoritative source, so I have listed the more authoritative sources first.
 
@@ -18,6 +18,7 @@ Before proceeding, it's worth briefly mentioning the [Parish Dashboards](https:/
 
 * [Government legislation](#government-legislation)
 * [Disclosure and Barring Service (DBS)](#disclosure-and-barring-service-dbs)
+* [Department for Education](#department-for-education)
 * [Charity Commission](#charity-commission)
 * [Church of England: Legislation](#church-of-england-legislation)
 * [Church of England: Codes of Practice](#church-of-england-codes-of-practice)
@@ -29,7 +30,7 @@ Before proceeding, it's worth briefly mentioning the [Parish Dashboards](https:/
 ## Government legislation
 
 * [Safeguarding Vulnerable Groups Act 2006](https://www.legislation.gov.uk/ukpga/2006/47/contents)
-  * Includes the definition of 'regulated activity'.
+  * Includes the definition of 'regulated activity' in [Schedule 4](https://www.legislation.gov.uk/ukpga/2006/47/schedule/4).
 
 ## [Disclosure and Barring Service (DBS)](https://www.gov.uk/government/organisations/disclosure-and-barring-service)
 
@@ -38,6 +39,7 @@ Before proceeding, it's worth briefly mentioning the [Parish Dashboards](https:/
   * [Eligibility for Roles working with children](https://www.gov.uk/government/publications/eligibility-for-roles-working-with-children/eligiblity-for-roles-working-with-children)
   * [Eligibility for roles working with Adults](https://www.gov.uk/government/publications/eligibility-for-roles-working-with-adults)
     * [Enhanced DBS checks in the adult workforce](https://www.gov.uk/government/publications/work-with-adults-enhanced-without-adults-barred-list-checks/enhanced-dbs-checks-in-the-adult-workforce)
+      * I.e., without an Adult's Barred List check.
       * This could include 'any form of work carried out in a care home ... that gives the person carrying out the work the opportunity to have contact with the adults resident at that care home' or 'the conveying of an adult who receives a health or social care service', but only if it these activities take place 'on more than three days in any period of 30 days'.
   * [DBS guidance leaflets](https://www.gov.uk/government/publications/dbs-guidance-leaflets)
     * [Regulated activity with adults in England and Wales](https://www.gov.uk/government/publications/dbs-guidance-leaflets/regulated-activity-with-adults-in-england-and-wales) / [Regulated activity with children](https://www.gov.uk/government/publications/dbs-guidance-leaflets/regulated-activity-with-children)
@@ -63,13 +65,23 @@ Before proceeding, it's worth briefly mentioning the [Parish Dashboards](https:/
   * Volunteers can register for free.
   * Useful for people who volunteer in more than one setting.
 
+## Department for Education
+
+* [Regulated activity: removal of the supervision exemption (comes into force 1 September 2026)](https://www.gov.uk/government/publications/working-or-volunteering-in-regulated-activity-with-children/regulated-activity-removal-of-the-supervision-exemption-comes-into-force-1-september-2026)
+  * 'Where a person volunteers in multiple settings, each instance of teaching, training, instructing, caring for or supervising a child counts towards the "on more than 3 days in a 30-day period" period condition.'
+
 ## [Charity Commission](https://www.gov.uk/government/organisations/charity-commission)
 
 * [Safeguarding for charities and trustees](https://www.gov.uk/guidance/safeguarding-for-charities-and-trustees)
   * Brief introduction.
+  * 'All charities have a responsibility to ensure they don’t cause harm to anyone who has contact with them. Charities working with children or adults at risk have extra responsibilities.'
 * [Safeguarding and protecting people for charities and trustees](https://www.gov.uk/guidance/safeguarding-and-protecting-people-for-charities-and-trustees)
   * More detailed guidance.
+  * 'As part of fulfilling your trustee duties ... you must take reasonable steps to protect from harm people who come into contact with your charity.'
 * [How to report a serious incident in your charity](https://www.gov.uk/guidance/how-to-report-a-serious-incident-in-your-charity)
+  * 'A serious incident is an adverse event, whether actual or alleged, which results in or risks significant: harm to your charity’s beneficiaries, staff, volunteers or others who come into contact with your charity through its work ...'
+  * 'For those charities providing activities and services to children or adults at risk, the term safeguarding has a particular meaning under UK legislation and practice guidance and may require reporting of incidents to statutory safeguarding agencies.
+  * 'However, for the purposes of charity law and reporting obligations to the Commission as regulator, the Commission uses the term safeguarding as the range of measures in place to protect the people who come into contact with charities through their work from abuse and mistreatment of any kind (including neglect).'
 
 ## Church of England: Legislation
 
@@ -108,8 +120,8 @@ Only showing those resources that are clearly relevant for parish safeguarding.
   * Includes roles and responsibilities for the PCC, incumbent, churchwardens, parish safeguarding officer and DBS administrator.
   * Some useful templates in the appendices.
 * [Safeguarding Serious Incident Reporting to the Charity Commission](https://www.churchofengland.org/resources/safeguarding-gateway/reporting-and-managing-concerns-and-allegations/safeguarding-serious)
-  * 'All PCCs are charities and so are required to report all Serious Incidents (safeguarding and otherwise) to the Charity Commission.'
-  * 'A safeguarding Serious Incident is an adverse event, whether actual or alleged, which results in or risks significant harm to the charity’s beneficiaries, employees, office holders, volunteers or to others who come into contact with the charity through its work. This includes where there are allegations or incidents of abuse of or risks to beneficiaries or others connected with the charity’s activities.'
+  * 'One of the responsibilities of charity trustees is to report any Serious Incidents occurring within their charity to the Charity Commission. This House of Bishops’ guidance explains how to identify when a safeguarding Serious Incident occurs and sets out the procedure for reporting such incidents to the Charity Commission through the Diocesan Safeguarding Adviser.'
+  * See also Charity Commission guidance above.
 * [Safeguarding Guidance for Local Ecumenical Partnerships](https://www.churchofengland.org/resources/safeguarding-gateway/religious-communities-ecumenical-partnerships-and-teis-31)
   * Fairly brief.
 
@@ -119,14 +131,16 @@ Content for the public.
 
 ## Church of England: [The Safeguarding Gateway](https://www.churchofengland.org/resources/safeguarding-gateway)
 
-Resources for parishes, etc. Only showing those resources that are clearly relevant for parish safeguarding.
+Resources for parishes, etc.
+
+Only showing those resources that are clearly relevant for parish safeguarding.
 
 ### Overarching policy and definitions
 
 * [Promoting a safer church](https://www.churchofengland.org/resources/safeguarding-gateway/promoting-safer-church-0)
   * This is the Church of England's 2017 'Safeguarding policy statement for children, young people and adults', outlining some high-level principles and policy commitments.
   * 'All parts of the Church of England must adopt or take account of this Policy Statement within their own safeguarding policy.'
-* [Safeguarding in the Church](https://www.churchofengland.org/resources/safeguarding-gateway/safeguarding-children-young-people-and-vulnerable-adults)
+* [Safeguarding in the Church](https://www.churchofengland.org/resources/safeguarding-gateway/safeguarding-church)
   * 'This Guidance describes what is meant by “safeguarding” and defines the different forms that abuse and safeguarding concerns can take. As such, it provides the context and foundation for the complete suite of Church safeguarding codes of practice and other documents.'
   * Previously known as 'Safeguarding Children, Young People and Vulnerable Adults'.
   * Separate guidance on [Deliverance ministry](https://www.churchofengland.org/resources/safeguarding-gateway/safeguarding-church/deliverance-ministry) and [Spiritual abuse](https://www.churchofengland.org/resources/safeguarding-gateway/safeguarding-church/spiritual-abuse) is located here.
@@ -178,6 +192,7 @@ Resources for parishes, etc. Only showing those resources that are clearly relev
   * Shorter version of the 'Safer Recruitment & People Management Code of Practice': see above under 'Codes of Practice'.
 * [Additional Templates and Resources](https://www.churchofengland.org/resources/safeguarding-gateway/roles-working-practices-and-safer-recruitment/additional-templates)
   * For safer recruitment.
+  * Includes DBS eligibility guidance and infographic.
 * [Parish Safeguarding Officers](https://www.churchofengland.org/resources/safeguarding-gateway/roles-working-practices-and-safer-recruitment/parish-safeguarding)
   * Various resources related to PSOs, such as an appointment and introduction pack.
 * [Guidelines for Safer Working Practices](https://www.churchofengland.org/resources/safeguarding-gateway/roles-working-practices-and-safer-recruitment/guidelines-safer)
