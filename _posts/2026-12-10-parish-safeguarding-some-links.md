@@ -32,7 +32,7 @@ Before proceeding, it's worth briefly mentioning the [Parish Dashboards](https:/
 * [Safeguarding Vulnerable Groups Act 2006](https://www.legislation.gov.uk/ukpga/2006/47/contents)
   * Includes a definition of 'regulated activity' ([Schedule 4](https://www.legislation.gov.uk/ukpga/2006/47/schedule/4)).
   * See DBS guidance below for a clear summary of what counts as 'regulated activity'.
-  * Since 2012, 'vulnerable adult' has been defined simply as an adult to whom a 'regulated activity' is provided ([Section 60](https://www.legislation.gov.uk/ukpga/2006/47/section/60)
+  * Since 2012, 'vulnerable adult' has been defined simply as an adult to whom a 'regulated activity' is provided ([Section 60](https://www.legislation.gov.uk/ukpga/2006/47/section/60)).
 * [Care Act 2014](https://www.legislation.gov.uk/ukpga/2014/23/contents)
   * Sets out the duties of local authorities regarding social care.
   * Uses language of [Safeguarding adults at risk of abuse or neglect](https://www.legislation.gov.uk/ukpga/2014/23/part/1/crossheading/safeguarding-adults-at-risk-of-abuse-or-neglect) (hence, 'adults at risk'), which applies to any adult who '(a) has needs for care and support (whether or not the authority is meeting any of those needs), (b) is experiencing, or is at risk of, abuse or neglect, and (c) as a result of those needs is unable to protect himself or herself against the abuse or neglect or the risk of it'.
