@@ -78,6 +78,8 @@ See [this article on the Ann Craft Trust website](https://www.anncrafttrust.org/
 
 ## Department for Education
 
+* [Working together to safeguard children](https://www.gov.uk/government/publications/working-together-to-safeguard-children--2)
+  * Statutory guidance, applicable to charity and faith-based organisations (see end of chapter on 'Organisational responsibilities').
 * [Regulated activity: removal of the supervision exemption (comes into force 1 September 2026)](https://www.gov.uk/government/publications/working-or-volunteering-in-regulated-activity-with-children/regulated-activity-removal-of-the-supervision-exemption-comes-into-force-1-september-2026)
   * 'Where a person volunteers in multiple settings, each instance of teaching, training, instructing, caring for or supervising a child counts towards the "on more than 3 days in a 30-day period" period condition.'
 
