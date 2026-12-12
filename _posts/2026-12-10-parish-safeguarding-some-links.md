@@ -8,7 +8,7 @@ date: 2026-12-10 20:19:02.968190000 +00:00
 ---
 I thought I'd try to put together a collection of links related to Church of England parish safeguarding. I'm certainly not an expert, and I haven't read all of the resources below in full. But I thought it would be helpful (to me, at least) to try to put everything in one place, along with some brief annotations to help me remember where to find things.
 
-As with any list of links, what follows is bound to go out of date, almost immediately! It was originally posted on **10 December 2026**, with minor updates most recently on **11 December 2026**. Do [contact me](/contact/) if you spot any errors, and I will try to keep it reasonably accurate.
+As with any list of links, what follows is bound to go out of date, almost immediately! It was originally posted on **10 December 2026**, with minor updates most recently on **12 December 2026**. Do [contact me](/contact/) if you spot any errors, and I will try to keep it reasonably accurate.
 
 I tend to think that it's often worth going directly to the most authoritative source, so I have listed the more authoritative sources first.
 
@@ -30,7 +30,14 @@ Before proceeding, it's worth briefly mentioning the [Parish Dashboards](https:/
 ## Government legislation
 
 * [Safeguarding Vulnerable Groups Act 2006](https://www.legislation.gov.uk/ukpga/2006/47/contents)
-  * Includes the definition of 'regulated activity' in [Schedule 4](https://www.legislation.gov.uk/ukpga/2006/47/schedule/4).
+  * Includes a definition of 'regulated activity' ([Schedule 4](https://www.legislation.gov.uk/ukpga/2006/47/schedule/4)).
+  * See DBS guidance below for a clear summary of what counts as 'regulated activity'.
+  * Since 2012, 'vulnerable adult' has been defined simply as an adult to whom a 'regulated activity' is provided ([Section 60](https://www.legislation.gov.uk/ukpga/2006/47/section/60)
+* [Care Act 2014](https://www.legislation.gov.uk/ukpga/2014/23/contents)
+  * Sets out the duties of local authorities regarding social care.
+  * Uses language of [Safeguarding adults at risk of abuse or neglect](https://www.legislation.gov.uk/ukpga/2014/23/part/1/crossheading/safeguarding-adults-at-risk-of-abuse-or-neglect) (hence, 'adults at risk'), which applies to any adult who '(a) has needs for care and support (whether or not the authority is meeting any of those needs), (b) is experiencing, or is at risk of, abuse or neglect, and (c) as a result of those needs is unable to protect himself or herself against the abuse or neglect or the risk of it'.
+
+See [this article on the Ann Craft Trust website](https://www.anncrafttrust.org/resources/safeguarding-adults-at-risk-definitions/) for more about the terminology of 'vulnerable adults' and 'adults at risk of harm'.
 
 ## [Disclosure and Barring Service (DBS)](https://www.gov.uk/government/organisations/disclosure-and-barring-service)
 
@@ -42,8 +49,12 @@ Before proceeding, it's worth briefly mentioning the [Parish Dashboards](https:/
       * I.e., without an Adult's Barred List check.
       * This could include 'any form of work carried out in a care home ... that gives the person carrying out the work the opportunity to have contact with the adults resident at that care home' or 'the conveying of an adult who receives a health or social care service', but only if it these activities take place 'on more than three days in any period of 30 days'.
   * [DBS guidance leaflets](https://www.gov.uk/government/publications/dbs-guidance-leaflets)
-    * [Regulated activity with adults in England and Wales](https://www.gov.uk/government/publications/dbs-guidance-leaflets/regulated-activity-with-adults-in-england-and-wales) / [Regulated activity with children](https://www.gov.uk/government/publications/dbs-guidance-leaflets/regulated-activity-with-children)
+    * [Regulated activity with adults in England and Wales](https://www.gov.uk/government/publications/dbs-guidance-leaflets/regulated-activity-with-adults-in-england-and-wales)
       * 'Regulated activity is work that a barred person must not do.'
+      * Gives a clear explanation of what counts as 'regulated activity' in the Safeguarding Vulnerable Groups Act 2006.
+    * [Regulated activity with children](https://www.gov.uk/government/publications/dbs-guidance-leaflets/regulated-activity-with-children)
+      * 'Regulated activity is work that a barred person must not do.'
+      * Gives a clear explanation of what counts as 'regulated activity' in the Safeguarding Vulnerable Groups Act 2006.
     * [DBS checks for adult social care roles](https://www.gov.uk/government/publications/dbs-guidance-leaflets/dbs-checks-for-adult-social-care-roles)
       * Includes guidance for appropriate DBS checks for 'Anyone who transports adults on behalf of an organisation...'.
     * [DBS checks for working with children in places of worship](https://www.gov.uk/government/publications/dbs-guidance-leaflets/dbs-checks-for-working-with-children-in-places-of-worship)
@@ -78,6 +89,7 @@ Before proceeding, it's worth briefly mentioning the [Parish Dashboards](https:/
 * [Safeguarding and protecting people for charities and trustees](https://www.gov.uk/guidance/safeguarding-and-protecting-people-for-charities-and-trustees)
   * More detailed guidance.
   * 'As part of fulfilling your trustee duties ... you must take reasonable steps to protect from harm people who come into contact with your charity.'
+  * Makes reference to 'adults at risk' using the definition from the Care Act 2014 (see above).
 * [How to report a serious incident in your charity](https://www.gov.uk/guidance/how-to-report-a-serious-incident-in-your-charity)
   * 'A serious incident is an adverse event, whether actual or alleged, which results in or risks significant: harm to your charity’s beneficiaries, staff, volunteers or others who come into contact with your charity through its work ...'
   * 'For those charities providing activities and services to children or adults at risk, the term safeguarding has a particular meaning under UK legislation and practice guidance and may require reporting of incidents to statutory safeguarding agencies.
