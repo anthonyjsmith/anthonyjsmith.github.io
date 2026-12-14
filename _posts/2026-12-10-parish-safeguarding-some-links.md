@@ -29,6 +29,8 @@ Before proceeding, it's worth briefly mentioning the [Parish Dashboards](https:/
 
 ## Government legislation
 
+* [The Police Act 1997 (Criminal Records) Regulations 2002](https://www.legislation.gov.uk/uksi/2002/233/contents)
+  * Outlines the activities that may require an Enhanced DBS check (without a Barred List check).
 * [Safeguarding Vulnerable Groups Act 2006](https://www.legislation.gov.uk/ukpga/2006/47/contents)
   * Includes a definition of 'regulated activity' ([Schedule 4](https://www.legislation.gov.uk/ukpga/2006/47/schedule/4)).
   * See DBS guidance below for a clear summary of what counts as 'regulated activity'.
