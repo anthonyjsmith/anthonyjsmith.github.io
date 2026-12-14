@@ -47,30 +47,15 @@ See [this article on the Ann Craft Trust website](https://www.anncrafttrust.org/
   * [Eligibility for roles working with Adults](https://www.gov.uk/government/publications/eligibility-for-roles-working-with-adults)
     * [Enhanced DBS checks in the adult workforce](https://www.gov.uk/government/publications/work-with-adults-enhanced-without-adults-barred-list-checks/enhanced-dbs-checks-in-the-adult-workforce)
       * I.e., without an Adult's Barred List check.
-      * This could include 'any form of work carried out in a care home ... that gives the person carrying out the work the opportunity to have contact with the adults resident at that care home' or 'the conveying of an adult who receives a health or social care service', but only if it these activities take place 'on more than three days in any period of 30 days'.
+      * This could include work carried out in a care home.
   * [DBS guidance leaflets](https://www.gov.uk/government/publications/dbs-guidance-leaflets)
-    * [Regulated activity with adults in England and Wales](https://www.gov.uk/government/publications/dbs-guidance-leaflets/regulated-activity-with-adults-in-england-and-wales)
-      * 'Regulated activity is work that a barred person must not do.'
-      * Gives a clear explanation of what counts as 'regulated activity' in the Safeguarding Vulnerable Groups Act 2006.
-    * [Regulated activity with children](https://www.gov.uk/government/publications/dbs-guidance-leaflets/regulated-activity-with-children)
+    * Regulated activity with [adults](https://www.gov.uk/government/publications/dbs-guidance-leaflets/regulated-activity-with-adults-in-england-and-wales) or [children](https://www.gov.uk/government/publications/dbs-guidance-leaflets/regulated-activity-with-children)
       * 'Regulated activity is work that a barred person must not do.'
       * Gives a clear explanation of what counts as 'regulated activity' in the Safeguarding Vulnerable Groups Act 2006.
     * [DBS checks for adult social care roles](https://www.gov.uk/government/publications/dbs-guidance-leaflets/dbs-checks-for-adult-social-care-roles)
       * Includes guidance for appropriate DBS checks for 'Anyone who transports adults on behalf of an organisation...'.
-    * [DBS checks for working with children in places of worship](https://www.gov.uk/government/publications/dbs-guidance-leaflets/dbs-checks-for-working-with-children-in-places-of-worship)
-      * For example, 'teaching, training or instructing children' or 'care and supervision of children'.
-      * 'Anyone undertaking these activities on more than 3 days in any 30-day period is carrying out regulated activity with children and is eligible for an Enhanced with Children’s Barred List DBS check.'
-      * 'If someone does these activities but less often, they will be eligible for an Enhanced DBS check, but without the Children’s Barred List check. In these circumstances, they are not carrying out regulated activity with children.'
-      * Includes guidance for 'Anyone who drives a vehicle only for children or youth groups...'.
-    * [DBS checks for working with adults in places of worship](https://www.gov.uk/government/publications/dbs-guidance-leaflets/dbs-checks-for-working-with-adults-in-places-of-worship)
-      * 'Enhanced with Adults’ Barred List DBS check'
-        * Examples: 'providing personal care', 'conveying adults to, from or between health care, personal care and/or social work services', 'assisting an adult with the financial day-to-day running of their own home', 'day-to-day management of people undertaking these activities'.
-        * 'Anyone carrying out these activities is working in "regulated activity with adults" and only need to be doing any of these activities once to be eligible for an Enhanced with Adults’ Barred List DBS check.'
-      * 'Enhanced DBS check without an Adults’ Barred List check'
-        * 'An individual is eligible for this level of check when they carry out a specified activity, often enough to meet the period condition, for adults who belong to a specified group.'
-        * Examples of activities: 'providing assistance, advice or guidance wholly or mainly for certain adults', 'conveying certain adults to and from the faith setting', 'day-to-day management of people undertaking these activities'.
-        * 'These activities will only be eligible when they are provided to adults who fall within certain groups', such as adults who are 'living in residential accommodation because of their care or nursing needs', 'living in sheltered housing', 'in receipt of care or assistance at home because of their age, health or disability' or 'in receipt of the activity because of their age, illness or disability'.
-        * 'The person carrying out the activity must be doing it often enough to meet the period condition which is', for example, 'at any time on more than three days in any period of 30 days'.
+    * DBS checks for working with [children](https://www.gov.uk/government/publications/dbs-guidance-leaflets/dbs-checks-for-working-with-children-in-places-of-worship) or [adults](https://www.gov.uk/government/publications/dbs-guidance-leaflets/dbs-checks-for-working-with-adults-in-places-of-worship) in places of worship
+      * Explains when an Enhanced with Children’s or Adults' Barred List DBS check is required, and when an Enhanced DBS check is required, but without the Children’s or Adults' Barred List check.
   * [Find out what type of DBS check you can get](https://www.gov.uk/find-out-dbs-check) (DBS eligibility tool)
 * [DBS Update Service](https://www.gov.uk/dbs-update-service)
   * Volunteers can register for free.
@@ -115,6 +100,8 @@ Only showing those resources that are clearly relevant for parish safeguarding.
 * [Safer Recruitment & People Management Code of Practice](https://www.churchofengland.org/resources/safeguarding-gateway/roles-working-practices-and-safer-recruitment/safer-recruitment)
   * Covers (in great detail) the recruitment of clergy, employees, volunteers, and elected members.
   * See below for a shorter version: 'Summary Guides to the Elements of Safer Recruitment and People Management'.
+  * What kind of DBS checks are required? See Appendix C.
+  * Do PCC members need a DBS check? Not necessarily. See Appendix C2.
 * [Reporting Safeguarding Concerns & Allegations Code of Practice](https://www.churchofengland.org/resources/safeguarding-gateway/reporting-and-managing-concerns-and-allegations/reporting)
   * Fairly brief, covering things such as the 4 Rs (Recognise, Respond, Record, Refer).
 * [Safeguarding Learning & Development Framework](https://www.churchofengland.org/resources/safeguarding-gateway/safeguarding-learning-and-development-framework)
@@ -185,7 +172,7 @@ Only showing those resources that are clearly relevant for parish safeguarding.
 * [Gangs, Grooming and County Lines](https://www.churchofengland.org/resources/safeguarding-gateway/children-and-young-people/gangs-grooming-and-county-lines)
   * Brief overview.
 * [Social Media Resources](https://www.churchofengland.org/resources/safeguarding-gateway/children-and-young-people/social-media-resources)
-  * Brief 'How to' guide that 'provides clear principles and practical guidance on the safeguarding considerations associated with social media accounts within parish settings'.
+  * Brief 'How to' guide about safeguarding and social media.
 * [Digital Safeguarding](https://www.churchofengland.org/resources/safeguarding-gateway/children-and-young-people/digital-safeguarding)
   * Brief 'How to' guide about online youth work.
 * [Youth activities in private dwellings](https://www.churchofengland.org/resources/safeguarding-gateway/children-and-young-people/youth-activities-private-dwellings)
@@ -204,6 +191,7 @@ Only showing those resources that are clearly relevant for parish safeguarding.
 
 * [Summary Guides to the Elements of Safer Recruitment and People Management](https://www.churchofengland.org/resources/safeguarding-gateway/roles-working-practices-and-safer-recruitment/summary-guides)
   * Shorter version of the 'Safer Recruitment & People Management Code of Practice': see above under 'Codes of Practice'.
+  * Advertising a Role: includes comments about 'role drift'.
 * [Additional Templates and Resources](https://www.churchofengland.org/resources/safeguarding-gateway/roles-working-practices-and-safer-recruitment/additional-templates)
   * For safer recruitment.
   * Includes DBS eligibility guidance and infographic.
