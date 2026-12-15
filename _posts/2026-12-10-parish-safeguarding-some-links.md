@@ -141,10 +141,13 @@ Only showing those resources that are clearly relevant for parish safeguarding.
 ### Overarching policy and definitions
 
 * [Promoting a safer church](https://www.churchofengland.org/resources/safeguarding-gateway/promoting-safer-church-0)
-  * This is the Church of England's 2017 'Safeguarding policy statement for children, young people and adults', outlining some high-level principles and policy commitments.
+  * This is the Church of England's 2017 'Safeguarding policy statement for children, young people and adults', outlining (briefly) some high-level principles and policy commitments.
+  * 'Safeguarding means the action the Church takes to promote a safer culture.'
   * 'All parts of the Church of England must adopt or take account of this Policy Statement within their own safeguarding policy.'
 * [Safeguarding in the Church](https://www.churchofengland.org/resources/safeguarding-gateway/safeguarding-church)
-  * 'This Guidance describes what is meant by “safeguarding” and defines the different forms that abuse and safeguarding concerns can take. As such, it provides the context and foundation for the complete suite of Church safeguarding codes of practice and other documents.'
+  * 'This Guidance ... provides the context and foundation for the complete suite of Church safeguarding codes of practice and other documents.'
+  * Section 1 'provides an overview of what safeguarding is and why it is important'.
+  * Section 2 'sets out definitions and signs of abuse'.
   * Previously known as 'Safeguarding Children, Young People and Vulnerable Adults'.
   * Separate guidance on [Deliverance ministry](https://www.churchofengland.org/resources/safeguarding-gateway/safeguarding-church/deliverance-ministry) and [Spiritual abuse](https://www.churchofengland.org/resources/safeguarding-gateway/safeguarding-church/spiritual-abuse) is located here.
 * [The National Safeguarding Standards](https://www.churchofengland.org/safeguarding/about-safeguarding/national-safeguarding-standards)
@@ -215,7 +218,7 @@ Only showing those resources that are clearly relevant for parish safeguarding.
   * Campaign from June 2026 intended 'to raise awareness of how to recognise and report safeguarding concerns'.
   * Resources include various posters, including one about the 4 Rs.
 * [Promoting a Safer Church Posters](https://www.churchofengland.org/resources/safeguarding-gateway/safeguarding-posters-and-campaigns/promoting-safer-church-posters)
-  * The standard poster for displaying key contact details.
+  * The standard poster for displaying key contact details and the policy commitments from 'Promoting a safer church'.
 * [Frequently used templates and resources](https://www.churchofengland.org/resources/safeguarding-gateway/safeguarding-templates-posters-and-campaigns/frequently-used)
   * Quite an assorted collection (currently), including a Model Parish Safeguarding Policy.
 * [Safe Spaces Posters](https://www.churchofengland.org/resources/safeguarding-gateway/safeguarding-posters-and-campaigns/safe-spaces-posters)
