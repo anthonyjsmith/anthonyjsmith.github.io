@@ -8,7 +8,7 @@ date: 2026-12-10 20:19:02.968190000 +00:00
 ---
 I thought I'd try to put together a collection of links related to Church of England parish safeguarding. I'm certainly not an expert, and I haven't read all of the resources below in full. But I thought it would be helpful (to me, at least) to try to put everything in one place, along with some brief annotations to help me remember where to find things.
 
-As with any list of links, what follows is bound to go out of date, almost immediately! It was originally posted on **10 December 2026**, with minor updates most recently on **14 December 2026**. Do [contact me](/contact/) if you spot any errors, and I will try to keep it reasonably accurate.
+As with any list of links, what follows is bound to go out of date, almost immediately! It was originally posted on **10 December 2026**, with minor updates most recently on **15 December 2026**. Do [contact me](/contact/) if you spot any errors, and I will try to keep it reasonably accurate.
 
 I tend to think that it's often worth going directly to the most authoritative source, so I have listed the more authoritative sources first.
 
