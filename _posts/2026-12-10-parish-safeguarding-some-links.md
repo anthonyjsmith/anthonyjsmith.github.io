@@ -147,6 +147,8 @@ Only showing those resources that are clearly relevant for parish safeguarding.
 * [Safeguarding in the Church](https://www.churchofengland.org/resources/safeguarding-gateway/safeguarding-church)
   * 'This Guidance ... provides the context and foundation for the complete suite of Church safeguarding codes of practice and other documents.'
   * Section 1 'provides an overview of what safeguarding is and why it is important'.
+    * Describes safeguarding as: 'The duty to positively promote a safer culture and encourage safe behaviours in order to protect people from harm'.
+    * Introduces 'a safeguarding continuum which ranges from those cases requiring immediate emergency response, to those where a pastoral response will be most helpful'.
   * Section 2 'sets out definitions and signs of abuse'.
   * Previously known as 'Safeguarding Children, Young People and Vulnerable Adults'.
   * Separate guidance on [Deliverance ministry](https://www.churchofengland.org/resources/safeguarding-gateway/safeguarding-church/deliverance-ministry) and [Spiritual abuse](https://www.churchofengland.org/resources/safeguarding-gateway/safeguarding-church/spiritual-abuse) is located here.
@@ -177,7 +179,7 @@ Only showing those resources that are clearly relevant for parish safeguarding.
 * [Gangs, Grooming and County Lines](https://www.churchofengland.org/resources/safeguarding-gateway/children-and-young-people/gangs-grooming-and-county-lines)
   * Brief overview.
 * [Social Media Resources](https://www.churchofengland.org/resources/safeguarding-gateway/children-and-young-people/social-media-resources)
-  * Brief 'How to' guide about safeguarding and social media.
+  * Various resources about safeguarding and social media.
 * [Digital Safeguarding](https://www.churchofengland.org/resources/safeguarding-gateway/children-and-young-people/digital-safeguarding)
   * Brief 'How to' guide about online youth work.
 * [Youth activities in private dwellings](https://www.churchofengland.org/resources/safeguarding-gateway/children-and-young-people/youth-activities-private-dwellings)
