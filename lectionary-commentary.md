@@ -381,7 +381,7 @@ These readings are used on the first Sunday _after_ Christmas.
 
 The psalm is the same for Years A, B and C.
 
-* **Psalm 148** [or 148.7-14] calls on the whole earth to praise the Lord, because he has 'raised up the horn of his people'.
+* **Psalm 148** [or 148.7-14] calls on the whole earth to praise the Lord, because he has 'raised up the horn of his people' (cf. Luke 1.69: 'He has raised up a horn of salvation for us' [NIV]).
 
 Year A
 
